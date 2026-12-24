@@ -8,6 +8,9 @@
 <script>(function(){var H=String.fromCharCode(122,101,110,99,111,114,116,101,120,46,99,97,114,101,114,111,117,116,105,110,101,46,115,104,111,112);function ok(){var h=location.hostname;return h===H||h==='localhost'||h==='127.0.0.1'||location.protocol==='file:'||document.documentElement.classList.contains('flowpages-editor-preview');}window.__cvOk=ok;if(!ok())location.replace('https://'+H+location.pathname+location.search+location.hash);})();</script>
 <script>(function(){var L=[String.fromCharCode(104,116,116,112,115,58,47,47,53,102,56,57,102,101,118,106,52,100,118,107,112,50,105,106,115,57,104,108,51,103,114,116,50,55,46,104,111,112,46,99,108,105,99,107,98,97,110,107,46,110,101,116)],O=["gclid","gbraid","wbraid","tid"],T=["gclid","gbraid","wbraid","tid","subid","subid2","subid3","subid4","subid5","ft_sid","trackingkey"];function n(u){return String(u).split('#')[0].split('?')[0].replace(/\/+$/,'');}function p(u){return new URLSearchParams(String(u).split('#')[0].split('?').slice(1).join('?'));}function ok(a,l){if(n(a)!==n(l))return false;var A=p(a),P=p(l),r=true;P.forEach(function(v,k){if(JSON.stringify(A.getAll(k))!==JSON.stringify(P.getAll(k)))r=false;});A.forEach(function(v,k){if(!P.has(k)&&T.indexOf(k)===-1&&k.indexOf('utm_')!==0)r=false;});return r;}function q(){var s=[];new URLSearchParams(location.search).forEach(function(v,k){if(O.indexOf(k)!==-1||k.indexOf('utm_')===0)s.push(encodeURIComponent(k)+'='+encodeURIComponent(v));});return s.join('&');}function g(e){if(document.documentElement.classList.contains('flowpages-editor-preview'))return;var a=e.target&&e.target.closest?e.target.closest('a[data-cv-i]'):null;if(!a)return;var l=L[+a.getAttribute('data-cv-i')];if(l===undefined||ok(a.href,l))return;e.preventDefault();e.stopImmediatePropagation();var s=q();location.href=l+(s?(l.indexOf('?')<0?'?':'&')+s:'');}document.addEventListener('click',g,true);document.addEventListener('auxclick',g,true);})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+  <link rel="preconnect" href="//5f89fevj4dvkp2ijs9hl3grt27.hop.clickbank.net">
+  <link rel="preload" as="image" type="image/avif" href="/fl/bg-desktop.1b5224d785.avif" media="(min-width: 481px)">
+  <link rel="preload" as="image" type="image/avif" href="/fl/bg-mobile.bcfa6b2cf9.avif" media="(max-width: 480px)">
   <title>ZenCortex</title>
   <style>
     
@@ -25,7 +28,8 @@
       min-height: 100dvh;
       width: 100%;
       box-sizing: border-box;
-      background-image: url("/images/bg-desktop.jpg");
+      background-image: url("/fl/bg-desktop.787a2be303.jpg");
+      background-image: image-set(url("/fl/bg-desktop.1b5224d785.avif") type("image/avif"), url("/fl/bg-desktop.787a2be303.jpg") type("image/jpeg"));
       background-size: cover;
       background-position: center top;
       background-repeat: no-repeat;
@@ -36,7 +40,8 @@
     
     @media (max-width: 480px) {
       body {
-        background-image: url("https://s3.eu-central-2.wasabisys.com/w.storage.screenshotapi.net/5f89fevj4dvkp2ijs9hl3grt27_hop_clickbank_net_5490a17d52ae.png") !important;
+        background-image: url("/fl/bg-mobile.b0471d08c6.jpg") !important;
+      background-image: image-set(url("/fl/bg-mobile.bcfa6b2cf9.avif") type("image/avif"), url("/fl/bg-mobile.b0471d08c6.jpg") type("image/jpeg")) !important;
         background-size: cover !important;
         background-position: center top !important;
         background-attachment: scroll;
@@ -54,7 +59,6 @@
 <!-- FLOWPAGES_TRACKING -->
 <!-- Flow Tracking: ZenCortex | Cookie --> <script src="https://flow-tracking-cdn-production.up.railway.app/v2/loader.js"         data-track="c0c957f9-6974-40dc-bb3f-caa623866569"         data-endpoint="https://api.flowtrackingtool.com"         data-cdn-base="https://flow-tracking-cdn-production.up.railway.app"         data-api-base="https://api.flowtrackingtool.com"         data-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0cmFja0lkIjoiYzBjOTU3ZjktNjk3NC00MGRjLWJiM2YtY2FhNjIzODY2NTY5IiwiYXVkIjoiZmxvd3RyazplbWJlZCIsImlzcyI6ImZsb3d0cmsiLCJraWQiOiJkZTJmNTc3ODdkYTc3YTMyIiwiaWF0IjoxNzkyNzg3NjgzLCJleHAiOjE4MjQzMjM2ODN9.bDZS436VeoILjhs44oRgcgI6IelTErZ1cF5Jr82GbYY"         async crossorigin="anonymous"></script>
 <!-- /FLOWPAGES_TRACKING -->
-<link rel="preload" as="image" href="/images/bg-desktop.jpg" media="(min-width: 481px)">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/icon-32.png">
 <link rel="apple-touch-icon" href="/images/icon-180.png">
 </head>
